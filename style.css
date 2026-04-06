@@ -1,0 +1,242 @@
+html {
+scroll-behavior: smooth;
+}
+.contact-info p {
+    margin: 5px 0; /* Reduces vertical space between lines */
+    line-height: 1.4; /* Improves readability */
+}
+.contact-info h2 {
+    border-left: 5px solid #0073b1; /* The blue accent bar */
+    padding-left: 15px;
+    text-transform: uppercase;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.contact-info ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.contact-info li {
+    margin-bottom: 20px; /* Adds just enough breathing room */
+}
+* { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0f2f5;
+    color: #333;
+}
+
+.resume-wrapper {
+    display: flex; /* Layout Technique: Flexbox */
+    max-width: 1100px;
+    margin: 20px auto;
+    background: white;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+/* Sidebar Styling */
+.sidebar {
+    width: 280px;
+    background: #2c3e50;
+    color: white;
+    padding: 40px 20px;
+}
+
+.avatar {
+    width: 235px;
+    height: 235px;
+    border-radius: 50%;
+    border: 5px solid #3498db;
+    margin-bottom: 20px;
+}
+
+.nav-link {
+    display: block;
+    color: #bdc3c7;
+    text-decoration: none;
+    padding: 12px 0;
+    border-bottom: 1px solid #34495e;
+    transition: 0.3s;
+}
+
+.nav-link:hover { color: #fff; padding-left: 10px; }
+
+/* Content Styling */
+.content-page { padding: 50px; flex: 1; }
+
+.resume-section { margin-bottom: 40px; }
+
+h1 {
+    font-size: 1.4rem;
+    color: #2c3e50;
+    border-left: 5px solid #3498db;
+    padding-left: 15px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+/* Box Model: Padding and Borders */
+.edu-card, .proj-card {
+    padding: 15px;
+    border: 1px solid #eee;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+#skill-filter {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+}
+
+.ui-btn {
+    padding: 5px 12px;
+    background: #3498db;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* jQuery Interaction Class */
+.highlight { background-color: #fff9c4; border-color: #fbc02d; }
+/* --- FORM STYLING --- */
+.contact-form {
+    background: #fdfdfd;
+    padding: 25px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+}
+
+.form-group input, 
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+#form-status {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.error-border {
+    border: 2px solid #e74c3c !important;
+}
+
+.success-text {
+    color: #27ae60;
+}
+/* --- DARK MODE CLASSES --- */
+body.dark-theme {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+}
+
+.dark-theme .resume-wrapper {
+    background-color: #242424;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.5);
+}
+
+.dark-theme .content-page {
+    color: #e0e0e0;
+}
+
+.dark-theme h1, .dark-theme h3 {
+    color: #3498db;
+}
+
+.dark-theme .proj-card, .dark-theme .edu-card {
+    background-color: #2d2d2d;
+    border-color: #444;
+}
+
+/* --- HIRE ME PANEL (MODAL) --- */
+.modal-panel {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+}
+
+.panel-content {
+    background-color: white;
+    margin: 15% auto;
+    padding: 30px;
+    width: 350px;
+    text-align: center;
+    border-radius: 10px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+.panel-content h2 {
+    margin-bottom: 20px; /* Space between heading and paragraph */
+    font-size: 1.8rem;
+    color: #2c3e50;
+}
+.panel-content p {
+    margin-bottom: 30px; /* Space between paragraph and the button */
+    line-height: 1.6;    /* Better readability for multi-line text */
+    color: #555;
+}
+.panel-content .ui-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.dark-theme .panel-content {
+    background-color: #242424;
+    border: 1px solid #3498db;
+}
+
+#close-panel {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 24px;
+    color: #999;
+    cursor: pointer;
+}
+
+#close-panel:hover {
+    color: #e74c3c; /* Turns red when hovering to signal 'close' */
+}
+
+/* Floating Action Button */
+.fab-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}

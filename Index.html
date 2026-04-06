@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESUME</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="resume-wrapper">
+        <aside class="sidebar">
+            <div class="profile-box">
+                <img src="Profile html.jpg" alt="Profile" class="avatar">
+                <h2>Lyan Marc M. Loy-a</h2>
+                <p>Information Technology Student</p>
+            </div>
+            
+            <nav>
+                <a href="#summary" class="nav-link">Summary</a>
+                <a href="#skills" class="nav-link">Technical Skills</a>
+                <a href="#projects" class="nav-link">Portfolio</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact1" class="nav-link">Contact</a>
+            </nav>
+            <p id="visitor-greeting"></p>
+        </aside>
+
+        <main class="content-page">
+            <div id="contact" class="contact-info">
+    <h1>Contact Information</h1>
+    <ul>
+        <li><strong>Email:</strong> loyalyan02@gmail.com</li>
+        <li><strong>Phone:</strong> +6393 570 7453</li>
+        <li><strong>Address:</strong> Macabalan, Cagayan de Oro City</li>
+    </ul>
+</div>
+
+            <section id="summary" class="resume-section">
+                <h1>Summary</h1>
+                <p>Aspiring IT professional focused on full-stack development and network administration. Passionate about creating efficient, user-centric digital solutions.</p>
+            </section>
+
+            <section id="skills" class="resume-section">
+                <h1>Technical Skills</h1>
+                <input type="text" id="skill-filter" placeholder="Type to filter skills...">
+                <ul id="skill-list">
+                    <li>Java & Python Development</li>
+                    <li>Web Stack: HTML, CSS, JS</li>
+                    <li>Database: MySQL & PostgreSQL</li>
+                    <li>Cisco Networking (CCNA)</li>
+                </ul>
+            </section>
+
+            <section id="projects" class="resume-section">
+                <h1>Portfolio</h1>
+                <div id="dynamic-projects"></div>
+            </section>
+
+            <section id="education" class="resume-section">
+                <div class="section-header">
+                    <h1>Education</h1>
+                    <button id="btn-toggle-edu" class="ui-btn">Hide Details</button>
+                </div>
+                <div id="edu-details">
+                    <div class="edu-card">
+                        <h3>USTP - Cagayan de Oro</h3>
+                        <p>Bachelor of Science in Information Technology | 2026 - Present</p>
+                    </div>
+                    <div class="edu-card">
+                        <h3>GRSHS - X</h3>
+                        <p>Senior High School Graduate | 2019 - 2021</p>
+                    </div>
+                    <div id="edu-details">
+                    <div class="edu-card">
+                        <h3>Macabalan National High School</h3>
+                        <p>Junior High School | 2015 - 2019</p>
+                    </div>
+                </div>
+            </section>
+            <section id="contact1" class="resume-section">
+    <h1>Get In Touch</h1>
+    <form id="resume-contact-form" class="contact-form">
+        <div class="form-group">
+            <label for="visitor-name">Name:</label>
+            <input type="text" id="visitor-name" name="name" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+            <label for="visitor-email">Email:</label>
+            <input type="email" id="visitor-email" name="email" placeholder="yourname@example.com" required>
+        </div>
+        <div class="form-group">
+            <label for="visitor-message">Message:</label>
+            <textarea id="visitor-message" name="message" rows="4" placeholder="How can I help you?" required></textarea>
+        </div>
+        <button type="submit" id="btn-send" class="ui-btn">Send Message</button>
+        <p id="form-status"></p> </form>
+</section>
+        
+        </main>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+<button id="dark-mode-toggle" class="ui-btn">🌙 Toggle Dark Mode</button>
+
+<div id="hire-me-panel" class="modal-panel">
+    <div class="panel-content">
+        <span id="close-panel">&times;</span>
+        <h2>Work with Me!</h2>
+        <p>I am currently looking for internship opportunities in IT and Web Development.</p>
+        <a href="mailto:marclyan02@gmail.com" class="ui-btn">Send an Email</a>
+    </div>
+</div>
+
+<button id="btn-hire-me" class="fab-btn">Hire Me!</button>
+</html>
